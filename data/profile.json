@@ -1,0 +1,342 @@
+{
+  "profile": {
+    "name": "VARUN KUMAR",
+    "title": "Supply Chain Analyst",
+    "organization": "Wayfiar | 3+ Years Experience | USA, Enfield,",
+    "profileImage": "assets/varun.jpeg",
+    "cvPath": "Varun_Kumar_SCA.pdf",
+    "metrics": [
+      "3+ Years Experience",
+      "$1.2M Annual Savings",
+      "18% Claims Reduction",
+      "40% Reporting Time Saved"
+    ]
+  },
+  
+  "bio": {
+    "introduction": "<span class=\"highlight\">Strategic Supply Chain Analyst</span> with <span class=\"highlight\">3+ years of experience</span> driving decision-making and operational excellence across <span class=\"highlight\">healthcare and tech sectors</span>. Skilled in <span class=\"highlight\">SQL, Tableau, Power BI</span>, and requirements elicitation to deliver <span class=\"highlight\">high-impact analytical solutions</span>.",
+    "background": "Demonstrated ability to transform complex supply chain data into actionable insights, streamline operational processes, and align logistics and planning solutions with organizational goals <span class=\"highlight\">killed in stakeholder collaboration, demand planning, inventory analysis</span>, and translating business needs into <span class=\"highlight\">scalable, value-driven solutions</span> in fast-paced environments.",
+    "researchFocus": "Specialized in <span class=\"highlight\">Specialized in supply chain analytics and process optimization</span>, delivering <span class=\"highlight\">$1.2M annual cost savings</span> through data-driven insights. Proven track record in <span class=\"highlight\">reducing claims processing errors by 18%</span>, <span class=\"highlight\">improving workflow efficiency by 40%</span>, and <span class=\"highlight\">enhancing data accuracy</span> through comprehensive business analysis and cross-functional collaboration."
+  },
+  
+  "contact": {
+    "email": "varunk0074@gmail.com ",
+    "phone": "+1 (213) 886-0811 ",
+    "location": "Enfield, CT, USA",
+    "linkedin": "https://www.linkedin.com/in/varun-kumar-94a097151/",
+    "github": null,
+    "googleScholar": null,
+    "twitter": null,
+    "website": null,
+    "trailhead": null
+  },
+  
+  "navigation": [
+    {"label": "About", "href": "#banner"},
+    {"label": "Experience", "href": "#publications"},
+    {"label": "Projects", "href": "#projects"},
+    {"label": "Skills", "href": "#skills"},
+    {"label": "Education", "href": "#education"},
+    {"label": "Contact", "href": "mailto:yasaswinibunny22@gmail.com"}
+  ],
+  
+  "publications": [
+    {
+      "id": "humana",
+      "title": "Supply Chain Analyst",
+      "authors": "Wayfiar | USA",
+      "venue": "Feb 2025 - Present",
+      "description": "<div class='impact-metrics'><span class='metric'>5M+ Members Analyzed</span><span class='metric'>$1.2M Annual Savings</span><span class='metric'>15+ Tableau Dashboards</span><span class='metric'>18% Claims Reduction</span></div><br/><strong>Key Achievements:</strong><br/>• <strong>Extracted claims data for over 5 million members</strong> using SQL to identify anomalies in billing codes, <span class='highlight'>reducing incorrect claims resubmissions by 18% and saving approximately $1.2M annually</span><br/>• <strong>Built 15+ Tableau dashboards</strong> for executive and operations teams to monitor performance metrics for Medicare Advantage programs, <span class='highlight'>decreasing reporting preparation time by 40% and improving data accuracy across departments</span><br/>• <strong>Worked with care coordination and IT teams</strong> to gather and document 30+ detailed business and functional requirements for a care plan digitization project, <span class='highlight'>which increased staff compliance with workflow standards</span><br/>• <strong>Investigated prior authorization delays</strong> by reviewing workflows and stakeholder interviews; proposed improvements <span class='highlight'>reduced average processing time from 5.2 days to 2.4 days, improving patient satisfaction scores</span><br/>• <strong>Conducted weekly root cause analyses</strong> on service request failures, identifying common breakdown points and contributing to procedural changes that <span class='highlight'>lowered escalations by 26% over a 6-month period</span><br/>• <strong>Led UAT coordination for 3 SAP ERP–EHR integration updates</strong>, validating 50+ defects, tracking resolution in JIRA, and ensuring no critical issues during production deployment across Humana's primary care ecosystem<br/>• <strong>Analyzed member engagement data</strong> using SQL and Excel to identify trends in wellness program participation, informing a targeted outreach campaign that <span class='highlight'>increased preventive screening enrollment by 12.7% quarter-over-quarter</span>",
+      "image": "images/wayfair.jpg",
+      "links": {
+        "paper": null,
+        "github": null,
+        "status": null
+      }
+    },
+    {
+      "id": "cybage-software",
+      "title": "Supply Chain Analyst",
+      "authors": "Intex Technologies | India",
+      "venue": "Dec 2020 - Jun 2023",
+      "description": "<div class='impact-metrics'><span class='metric'>4 Client Platforms</span><span class='metric'>100+ User Stories</span><span class='metric'>35% Manual Reduction</span><span class='metric'>20+ Global Stakeholders</span></div><br/><strong>Key Achievements:</strong><br/>• <strong>Facilitated requirements gathering for 4 client software platforms</strong> in retail and logistics sectors, <span class='highlight'>documenting 100+ user stories, functional specs, and workflows that ensured consistent delivery across Agile development cycles</span><br/>• <strong>Conducted stakeholder interviews with more than 20 client representatives</strong> across global time zones to identify business needs, <span class='highlight'>capturing accurate acceptance criteria and reducing requirement changes during development</span><br/>• <strong>Created over 25 detailed process flowcharts</strong> using Visio and Lucidchart to map current and proposed workflows, <span class='highlight'>enabling development teams to reduce turnaround times on feature delivery</span><br/>• <strong>Reviewed 200,000+ data records during legacy system migrations</strong>, using SQL and Excel validations to flag inconsistencies and <span class='highlight'>support data cleansing processes that improved import accuracy</span><br/>• <strong>Coordinated UAT and QA cycles for 5 major feature rollouts</strong>, preparing 200+ test cases, validating system behavior, and <span class='highlight'>tracking over 60 defects across multiple sprints in JIRA</span><br/>• <strong>Produced weekly executive-level reports</strong> summarizing risks, open issues, timelines, and resource utilization for all active projects, <span class='highlight'>supporting on-time delivery across 100% of client implementations during tenure</span><br/>• <strong>Collaborated with cross-functional teams to redesign client inventory workflows</strong>, leading to a revised module that <span class='highlight'>cut manual reconciliation efforts by 35%, validated through post-deployment metrics over a 3-month window</span>",
+      "image": "images/cybage-software-logo.jpg",
+      "links": {
+        "paper": null,
+        "github": null,
+        "status": null
+      }
+    }
+  ],
+  
+  "skills": {
+    "supplyChainPlanning": [
+  "Demand Forecasting",
+  "Supply Planning",
+  "Inventory Planning",
+  "Capacity Planning",
+  "Sales & Operations Planning (S&OP)",
+  "Material Requirements Planning (MRP)",
+  "Production Planning",
+  "Replenishment Planning"
+],
+
+"inventoryWarehouseManagement": [
+  "Inventory Optimization",
+  "Safety Stock Planning",
+  "Cycle Counting",
+  "Warehouse Operations",
+  "Slotting Optimization",
+  "ABC Analysis",
+  "Stock Reconciliation",
+  "WMS (Warehouse Management Systems)"
+],
+
+"logisticsDistribution": [
+  "Transportation Planning",
+  "Freight Management",
+  "Route Optimization",
+  "Carrier Management",
+  "Last-Mile Delivery",
+  "3PL Coordination",
+  "Import/Export Operations",
+  "Cold Chain Management"
+],
+
+"dataAnalysisVisualization": [
+  "SQL",
+  "Advanced Excel (Pivot Tables, Power Query, Macros)",
+  "Power BI",
+  "Tableau",
+  "Data Modeling",
+  "Forecasting Models",
+  "KPI Dashboards",
+  "Data Storytelling"
+],
+
+"toolsTechnologies": [
+  "SAP SCM / SAP S4 HANA",
+  "Oracle SCM",
+  "Manhattan WMS",
+  "Blue Yonder",
+  "Kinaxis",
+  "Microsoft Office Suite",
+  "Google Sheets",
+  "Smartsheet"
+],
+
+"procurementSupplierManagement": [
+  "Strategic Sourcing",
+  "Supplier Negotiation",
+  "Vendor Management",
+  "RFQ/RFP Management",
+  "Contract Management",
+  "Spend Analysis",
+  "Supplier Performance Evaluation"
+],
+
+"processImprovement": [
+  "Lean Supply Chain",
+  "Six Sigma",
+  "Continuous Improvement",
+  "Process Mapping",
+  "Cost Reduction Strategies",
+  "Root Cause Analysis",
+  "Workflow Optimization"
+],
+
+"documentationReporting": [
+  "SOP Documentation",
+  "Supply Chain Reports",
+  "Performance Reports",
+  "Forecast Reports",
+  "Inventory Reports",
+  "Executive Presentations"
+],
+
+"softSkills": [
+  "Analytical Thinking",
+  "Problem Solving",
+  "Communication Skills",
+  "Cross-functional Collaboration",
+  "Time Management",
+  "Negotiation Skills",
+  "Attention to Detail",
+  "Decision Making"
+]
+  },
+  
+  "projects": [
+    {
+    "id": "demand-forecasting-optimization",
+    "title": "AI-Based Demand Forecasting System",
+    "year": "2025",
+    "category": "professional",
+    "shortDescription": "Machine learning demand forecasting system improving forecast accuracy to 92% and reducing stockouts.",
+    "detailedDescription": "<div class='project-metrics'><span class='metric'>92% Forecast Accuracy</span><span class='metric'>30% Stockout Reduction</span><span class='metric'>ML Forecasting</span><span class='metric'>Power BI Dashboards</span></div><br/>Built an AI-driven demand forecasting model using historical sales and seasonality trends. Applied regression and time-series models to improve demand planning. Enabled proactive replenishment planning and reduced lost sales through accurate predictions.",
+    "media": { "type": "image", "src": "images/demand-forecasting.jpg", "poster": null },
+    "techStack": ["Python","SQL","Power BI","Machine Learning","Forecasting"],
+    "metrics": [
+      {"value":"92%","label":"Accuracy"},
+      {"value":"30%","label":"Stockout Reduction"},
+      {"value":"20%","label":"Inventory Savings"}
+    ],
+    "links": {"website":null,"github":null,"details":"#"},
+    "documentPath": null,
+    "isExpandable": true
+  },
+
+
+
+   {
+    "id": "inventory-optimization-system",
+    "title": "Inventory Optimization Model",
+    "year": "2025",
+    "category": "professional",
+    "shortDescription": "EOQ and safety stock model minimizing holding costs and improving service levels.",
+    "detailedDescription": "<div class='project-metrics'><span class='metric'>25% Cost Reduction</span><span class='metric'>EOQ Model</span><span class='metric'>Service Level Optimization</span></div><br/>Developed an inventory model using EOQ, reorder points, and safety stock calculations. Helped reduce excess inventory while maintaining 95% service levels across warehouses.",
+    "media": { "type": "image", "src": "images/inventory-optimization.jpg", "poster": null },
+    "techStack": ["Excel","Python","SQL","Inventory Planning"],
+    "metrics": [
+      {"value":"25%","label":"Cost Saved"},
+      {"value":"95%","label":"Service Level"},
+      {"value":"18%","label":"Inventory Reduction"}
+    ],
+    "links": {"website":null,"github":null,"details":"#"},
+    "documentPath": null,
+    "isExpandable": true
+  },
+
+  {
+    "id": "logistics-cost-analytics",
+    "title": "Logistics Cost Optimization Dashboard",
+    "year": "2025",
+    "category": "professional",
+    "shortDescription": "Transportation analytics identifying cost-saving opportunities across shipping routes.",
+    "detailedDescription": "<div class='project-metrics'><span class='metric'>15% Freight Savings</span><span class='metric'>Route Optimization</span><span class='metric'>Carrier Analysis</span></div><br/>Analyzed freight spend data and optimized routes using cost-per-mile analysis. Built dashboards to monitor carrier performance and lane utilization.",
+    "media": { "type": "image", "src": "images/logistics-analytics.jpg", "poster": null },
+    "techStack": ["Power BI","SQL","Excel","Data Analytics"],
+    "metrics": [
+      {"value":"15%","label":"Cost Reduction"},
+      {"value":"12%","label":"Faster Delivery"},
+      {"value":"20+","label":"Routes Optimized"}
+    ],
+    "links": {"website":null,"github":null,"details":"#"},
+    "documentPath": null,
+    "isExpandable": true
+  },
+
+  {
+    "id": "supplier-performance-analytics",
+    "title": "Supplier Performance Evaluation System",
+    "year": "2025",
+    "category": "professional",
+    "shortDescription": "Scorecard system evaluating supplier reliability and lead-time performance.",
+    "detailedDescription": "<div class='project-metrics'><span class='metric'>Supplier Scorecards</span><span class='metric'>Lead-Time Tracking</span><span class='metric'>On-Time Delivery</span></div><br/>Built a supplier KPI framework analyzing delivery reliability, quality, and cost. Enabled better supplier negotiations and sourcing decisions.",
+    "media": { "type": "image", "src": "images/supplier-analytics.jpg", "poster": null },
+    "techStack": ["Excel","SQL","Power BI","Procurement Analytics"],
+    "metrics": [
+      {"value":"22%","label":"Delay Reduction"},
+      {"value":"10%","label":"Cost Savings"},
+      {"value":"30+","label":"Suppliers Analyzed"}
+    ],
+    "links": {"website":null,"github":null,"details":"#"},
+    "documentPath": null,
+    "isExpandable": true
+  },
+
+  {
+    "id": "warehouse-operations-dashboard",
+    "title": "Warehouse Efficiency Dashboard",
+    "year": "2025",
+    "category": "professional",
+    "shortDescription": "Dashboard monitoring picking efficiency, utilization, and order fulfillment speed.",
+    "detailedDescription": "<div class='project-metrics'><span class='metric'>20% Productivity Boost</span><span class='metric'>Order Tracking</span><span class='metric'>Labor Efficiency</span></div><br/>Created real-time dashboards to monitor warehouse KPIs. Improved picking rates and reduced order processing times.",
+    "media": { "type": "image", "src": "images/warehouse-dashboard.jpg", "poster": null },
+    "techStack": ["Power BI","SQL","WMS Data","Analytics"],
+    "metrics": [
+      {"value":"20%","label":"Productivity Gain"},
+      {"value":"17%","label":"Faster Fulfillment"},
+      {"value":"99%","label":"Order Accuracy"}
+    ],
+    "links": {"website":null,"github":null,"details":"#"},
+    "documentPath": null,
+    "isExpandable": true
+  },
+
+  {
+    "id": "supply-chain-risk-analysis",
+    "title": "Supply Chain Risk Analysis Model",
+    "year": "2025",
+    "category": "academic",
+    "shortDescription": "Risk modeling system identifying disruptions and mitigation strategies.",
+    "detailedDescription": "<div class='project-metrics'><span class='metric'>Risk Heatmaps</span><span class='metric'>Scenario Planning</span><span class='metric'>Predictive Alerts</span></div><br/>Analyzed geopolitical, supplier, and logistics risks. Built risk heatmaps and scenario models to support contingency planning.",
+    "media": { "type": "image", "src": "images/risk-analysis.jpg", "poster": null },
+    "techStack": ["Python","Excel","Risk Modeling","Analytics"],
+    "metrics": [
+      {"value":"40%","label":"Risk Visibility Improved"},
+      {"value":"3","label":"Scenarios Modeled"},
+      {"value":"Real-time","label":"Alerts"}
+    ],
+    "links": {"website":null,"github":null,"details":"#"},
+    "documentPath": null,
+    "isExpandable": true
+  },
+
+  {
+    "id": "end-to-end-visibility-platform",
+    "title": "End-to-End Supply Chain Visibility Platform",
+    "year": "2025",
+    "category": "professional",
+    "shortDescription": "Integrated dashboard providing real-time visibility from supplier to customer.",
+    "detailedDescription": "<div class='project-metrics'><span class='metric'>Real-time Tracking</span><span class='metric'>Multi-node Visibility</span><span class='metric'>Control Tower View</span></div><br/>Developed a control tower dashboard integrating procurement, inventory, and logistics data. Improved coordination and reduced delays.",
+    "media": { "type": "image", "src": "images/control-tower.jpg", "poster": null },
+    "techStack": ["Power BI","SQL","ERP Data","Integration"],
+    "metrics": [
+      {"value":"30%","label":"Delay Reduction"},
+      {"value":"25%","label":"Response Time Improved"},
+      {"value":"100%","label":"Shipment Visibility"}
+    ],
+    "links": {"website":null,"github":null,"details":"#"},
+    "documentPath": null,
+    "isExpandable": true
+  }
+  ],
+  
+  "certifications": [
+    {
+      "name": "Databricks Generative AI Fundamentals",
+      "issuer": "Databricks",
+      "date": "Jan 2025",
+      "credentialId": null,
+      "credentialUrl": null
+    }
+  ],
+  
+  "education": [
+    {
+      "degree": "Master’s in Business Analytics",
+      "institution": "nternational American University",
+      "location": "Los Angeles",
+      "year": "Jan 2024 – May 2025",
+      "logo": "images/logo.jpg"
+    }
+   
+  ],
+  
+  "siteConfig": {
+    "siteTitle": "Yasaswini Reddy Naga - Business Analyst",
+    "favicon": null,
+    "themeColors": {
+      "primaryRed": "#2E86AB",
+      "lightRed": "#3498DB", 
+      "darkRed": "#1B4F72",
+      "textDark": "#2C3E50",
+      "textLight": "#6c757d",
+      "bgLight": "#f8f9fa",
+      "white": "#ffffff"
+    },
+    "domain": "yasaswini-naga.com",
+    "googleAnalytics": null
+  }
+}
